@@ -47,24 +47,24 @@ Styles based on Normalize v5.0.0 @link https://github.com/necolas/normalize.css
     font-style: normal;
     font-weight: 400;
     src: local('Roboto Regular'), local('Roboto-Regular'),
-        url(https://xn--80acudsbkfjdz2czc.xn--p1ai/fonts/roboto-regular_930678068cb1bea8d60f8083f9dab81d.woff) format('woff'),
-        url(https://xn--80acudsbkfjdz2czc.xn--p1ai/fonts/roboto-regular_930678068cb1bea8d60f8083f9dab81d.ttf) format('truetype');
+        url(https://poloniumm.github.io/pribor/fonts/roboto-regular_930678068cb1bea8d60f8083f9dab81d.woff) format('woff'),
+        url(https://poloniumm.github.io/pribor/fonts/roboto-regular_930678068cb1bea8d60f8083f9dab81d.ttf) format('truetype');
 }
 @font-face {
     font-family: 'Roboto Regular', sans-serif, helvetica, sans-serif;
     font-style: normal;
     font-weight: 400;
     src: local('Roboto Regular', sans-serif, helvetica, sans-serif), local('RobotoTh-Regular'),
-        url(https://xn--80acudsbkfjdz2czc.xn--p1ai/fonts/roboto-thin_9bdd16f8c2ad5debe2020a6569490275.woff) format('woff'),
-        url(https://xn--80acudsbkfjdz2czc.xn--p1ai/fonts/roboto-thin_9bdd16f8c2ad5debe2020a6569490275.ttf) format('truetype');
+        url(https://poloniumm.github.io/pribor/fonts/roboto-thin_9bdd16f8c2ad5debe2020a6569490275.woff) format('woff'),
+        url(https://poloniumm.github.io/pribor/fonts/roboto-thin_9bdd16f8c2ad5debe2020a6569490275.ttf) format('truetype');
 }
 @font-face {
     font-family: 'Roboto Regular', sans-serif, helvetica, sans-serif;
     font-style: normal;
     font-weight: 400;
     src: local('Roboto Regular', sans-serif, helvetica, sans-serif), local('RobotoLt-Regular'),
-        url(https://xn--80acudsbkfjdz2czc.xn--p1ai/fonts/roboto-light_85c220ba059dfba8286cf7085f2f591f.woff) format('woff'),
-        url(https://xn--80acudsbkfjdz2czc.xn--p1ai/fonts/roboto-light_85c220ba059dfba8286cf7085f2f591f.ttf) format('truetype');
+        url(https://poloniumm.github.io/pribor/fonts/roboto-light_85c220ba059dfba8286cf7085f2f591f.woff) format('woff'),
+        url(https://poloniumm.github.io/pribor/fonts/roboto-light_85c220ba059dfba8286cf7085f2f591f.ttf) format('truetype');
 }  
   
 @font-face {
@@ -179,39 +179,39 @@ Styles based on Normalize v5.0.0 @link https://github.com/necolas/normalize.css
 
 #fon1 {
 
-background: url(https://xn--80acudsbkfjdz2czc.xn--p1ai/wp-content/uploads/2025/05/11223344.jpg); 	background-repeat: no-repeat; background-position: center center; background-size: cover; background-attachment: fixed;
+background: url(https://poloniumm.github.io/pribor/wp-content/uploads/2025/05/11223344.jpg); 	background-repeat: no-repeat; background-position: center center; background-size: cover; background-attachment: fixed;
 
 }
 
 
 #fon2{
 
-background: url(https://xn--80acudsbkfjdz2czc.xn--p1ai/wp-content/uploads/2023/10/fon2-scaled.jpg); 	background-repeat: no-repeat; background-position: center center; background-size: cover; background-attachment: fixed;
+background: url(https://poloniumm.github.io/pribor/wp-content/uploads/2023/10/fon2-scaled.jpg); 	background-repeat: no-repeat; background-position: center center; background-size: cover; background-attachment: fixed;
 
 }
 
 #fon3 {
 	
-background: url(https://xn--80acudsbkfjdz2czc.xn--p1ai/wp-content/uploads/2023/10/fon3-scaled.jpg); 	background-repeat: no-repeat; background-position: center center; background-size: cover; background-attachment: fixed;
+background: url(https://poloniumm.github.io/pribor/wp-content/uploads/2023/10/fon3-scaled.jpg); 	background-repeat: no-repeat; background-position: center center; background-size: cover; background-attachment: fixed;
 
 }
 
 #fon4 {
 	
-	background: url(https://xn--80acudsbkfjdz2czc.xn--p1ai/wp-content/uploads/2023/08/fonfonych-1-scaled.jpg); 	background-repeat: no-repeat; background-position: center center; background-size: cover; background-attachment: fixed;
+	background: url(https://poloniumm.github.io/pribor/wp-content/uploads/2023/08/fonfonych-1-scaled.jpg); 	background-repeat: no-repeat; background-position: center center; background-size: cover; background-attachment: fixed;
 	
 	}
 
 	#fon5 {
 	
-		background: url(https://xn--80acudsbkfjdz2czc.xn--p1ai/wp-content/uploads/2022/11/fon8-scaled.jpg); 	background-repeat: no-repeat; background-position: center center; background-size: cover; background-attachment: fixed;
+		background: url(https://poloniumm.github.io/pribor/wp-content/uploads/2022/11/fon8-scaled.jpg); 	background-repeat: no-repeat; background-position: center center; background-size: cover; background-attachment: fixed;
 		
 		}
 
 
 		#fon6 {
 	
-			background: url(https://xn--80acudsbkfjdz2czc.xn--p1ai/wp-content/uploads/2022/11/fon999-scaled.jpg); 	background-repeat: no-repeat; background-position: center center; background-size: cover; background-attachment: fixed;
+			background: url(https://poloniumm.github.io/pribor/wp-content/uploads/2022/11/fon999-scaled.jpg); 	background-repeat: no-repeat; background-position: center center; background-size: cover; background-attachment: fixed;
 			
 			}
 
@@ -268,36 +268,36 @@ display: none;
 		
 #fon1 {
 
-background: url(https://xn--80acudsbkfjdz2czc.xn--p1ai/wp-content/uploads/2025/05/11223344.jpg); 	background-repeat: no-repeat; background-position: center center; background-size: cover; /*background-attachment: fixed;*/
+background: url(https://poloniumm.github.io/pribor/wp-content/uploads/2025/05/11223344.jpg); 	background-repeat: no-repeat; background-position: center center; background-size: cover; /*background-attachment: fixed;*/
 
 }	
 #fon2 {
 
-background: url(https://xn--80acudsbkfjdz2czc.xn--p1ai/wp-content/uploads/2023/10/fon2.jpg); 	background-repeat: no-repeat; background-position: center center; background-size: cover; /*background-attachment: fixed;*/
+background: url(https://poloniumm.github.io/pribor/wp-content/uploads/2023/10/fon2.jpg); 	background-repeat: no-repeat; background-position: center center; background-size: cover; /*background-attachment: fixed;*/
 
 }	
 #fon3 {
 
-background: url(https://xn--80acudsbkfjdz2czc.xn--p1ai/wp-content/uploads/2023/10/fon3-scaled.jpg); 	background-repeat: no-repeat; background-position: center center; background-size: cover; /*background-attachment: fixed;*/
+background: url(https://poloniumm.github.io/pribor/wp-content/uploads/2023/10/fon3-scaled.jpg); 	background-repeat: no-repeat; background-position: center center; background-size: cover; /*background-attachment: fixed;*/
 
 }	
 
 #fon4 {
 
-	background: url(https://xn--80acudsbkfjdz2czc.xn--p1ai/wp-content/uploads/2023/08/fonfonych-1-scaled.jpg); 	background-repeat: no-repeat; background-position: center center; background-size: cover; /*background-attachment: fixed;*/
+	background: url(https://poloniumm.github.io/pribor/wp-content/uploads/2023/08/fonfonych-1-scaled.jpg); 	background-repeat: no-repeat; background-position: center center; background-size: cover; /*background-attachment: fixed;*/
 	
 	}	
 
 
 #fon5 {
 
-	background: url(https://xn--80acudsbkfjdz2czc.xn--p1ai/wp-content/uploads/2022/11/fon8-scaled.jpg); 	background-repeat: no-repeat; background-position: center center; background-size: cover; /*background-attachment: fixed;*/
+	background: url(https://poloniumm.github.io/pribor/wp-content/uploads/2022/11/fon8-scaled.jpg); 	background-repeat: no-repeat; background-position: center center; background-size: cover; /*background-attachment: fixed;*/
 	
 	}	
 
 	#fon6 {
 
-		background: url(https://xn--80acudsbkfjdz2czc.xn--p1ai/wp-content/uploads/2022/11/fon999-scaled.jpg); 	background-repeat: no-repeat; background-position: center center; background-size: cover; /*background-attachment: fixed;*/
+		background: url(https://poloniumm.github.io/pribor/wp-content/uploads/2022/11/fon999-scaled.jpg); 	background-repeat: no-repeat; background-position: center center; background-size: cover; /*background-attachment: fixed;*/
 		
 		}	
 
@@ -4689,7 +4689,7 @@ transition: top 800ms;
   .p_anch a:hover { text-decoration:none; }
   .p_anch_bottom { margin:1500px 0 0 0; padding:0 0 50px 0; z-index:99999999999999;}
   .p_close { position:absolute; top:0; right:25px; width:1px; height:1px; padding:5px 11px 0 0; z-index:9999999999999; margin: 0px 0px 0px -127px;}
-  .p_close span { display:block; width:32px; height:32px; margin: -35px 0px 0px -127px;  background: url("https://xn--80acudsbkfjdz2czc.xn--p1ai/wp-content/uploads/2018/08/close1.png") no-repeat; z-index:99999999999999;}
+  .p_close span { display:block; width:32px; height:32px; margin: -35px 0px 0px -127px;  background: url("https://poloniumm.github.io/pribor/wp-content/uploads/2018/08/close1.png") no-repeat; z-index:99999999999999;}
 .p_close span:first-child {
      /* -ms-transform:rotate(45deg);
       -webkit-transform:rotate(45deg);
@@ -4742,7 +4742,7 @@ z-index:9999999999999;
 
 .fonsetka{
 	
-background: url(https://xn--80acudsbkfjdz2czc.xn--p1ai/wp-content/themes/ToPwWw/images/fon.png);
+background: url(https://poloniumm.github.io/pribor/wp-content/themes/ToPwWw/images/fon.png);
 
 
 background-repeat: repeat;	
@@ -4864,7 +4864,7 @@ color: #fff;
 text-transform: uppercase;
 margin: 0 auto;
 text-align: center;
-/*background: url(https://xn--80acudsbkfjdz2czc.xn--p1ai/wp-content/uploads/2018/06/222.jpg);*/
+/*background: url(https://poloniumm.github.io/pribor/wp-content/uploads/2018/06/222.jpg);*/
 opacity: 1;
 border-radius: 3px;
 	
@@ -5011,11 +5011,11 @@ background: #fff;
 }
 .carousel-button-left a{
    float: left; 
-   background: url(https://xn--80acudsbkfjdz2czc.xn--p1ai/wp-content/themes/ToPwWw/images/carousel-left.png); 
+   background: url(https://poloniumm.github.io/pribor/wp-content/themes/ToPwWw/images/carousel-left.png); 
 }
 .carousel-button-right a{
    float: right;
-   background: url(https://xn--80acudsbkfjdz2czc.xn--p1ai/wp-content/themes/ToPwWw/images/carousel-right.png); 
+   background: url(https://poloniumm.github.io/pribor/wp-content/themes/ToPwWw/images/carousel-right.png); 
 }
 
 /*********** SHADOW ***********/
@@ -5092,7 +5092,7 @@ padding: 0 auto;
 width: 100%; 
 height: auto;
 border-bottom: 1px solid #b5b5b5;  
-/*background: #fff url(https://xn--80acudsbkfjdz2czc.xn--p1ai/wp-content/uploads/2016/06/bfdf.jpg);*/  
+/*background: #fff url(https://poloniumm.github.io/pribor/wp-content/uploads/2016/06/bfdf.jpg);*/  
 min-width: 800px;  
 min-height: 300px; 
 }
